@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian States Recipes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdf5e6;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .state-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        .button {
+            background-color: #ff9900;
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.3s, background-color 0.3s; /* Smooth transition for hover effects */
+        }
+        .button img {
+            max-width: 200px; /* Adjusted size for better appearance */
+            max-height: 200px;
+            margin-bottom: 10px; /* Space between image and text */
+        }
+        .button:hover {
+            background-color: #cc7a00; /* Darker background on hover */
+            transform: scale(1.1); /* Slight zoom effect */
+        }
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 20px;
+}
+
+.navbar .logo h1 {
+  color: #fff;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar nav ul li {
+  display: inline;
+}
+
+.navbar nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.navbar nav ul li a:hover {
+  color: #f39c12;
+}
+
+/* Main container styles */
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+
+    </style>
+</head>
+<body>
+ <header>
+    <div class="navbar">
+      <div class="logo">
+        <h1>Swad se Swad Tak!</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="project.html">Home</a></li>
+ <li><a href="aboutus.html">About Us</a></li>
+
+          <li><a href="i.html">Recipes</a></li>
+         
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <h1>Explore Recipes by State</h1>
+    <div class="state-buttons">
+        <button class="button" onclick="window.location.href='gujarat.html'"><img src="guj.png" alt="Gujarat">Gujarat</button>
+        <button class="button" onclick="window.location.href='maharashtra.html'"><img src="maha.png" alt="Maharashtra">Maharashtra</button>
+        <button class="button" onclick="window.location.href='punjab.html'"><img src="pun.png" alt="Punjab">Punjab</button>
+        <button class="button" onclick="window.location.href='kerala.html'"><img src="k.png" alt="Kerala">Kerala</button>
+        <button class="button" onclick="window.location.href='tamilnadu.html'"><img src="tn.png" alt="Tamil Nadu">Tamil Nadu</button>
+        <button class="button" onclick="window.location.href='rajasthan.html'"><img src="raj.png" alt="Rajasthan">Rajasthan</button>
+        <button class="button" onclick="window.location.href='westbengal.html'"><img src="wb.png" alt="West Bengal">West Bengal</button>
+        <button class="button" onclick="window.location.href='uttarpradesh.html'"><img src="up.png" alt="Uttar Pradesh">Uttar Pradesh</button>
+        <button class="button" onclick="window.location.href='assam.html'"><img src="a.png" alt="Assam">Assam</button>
+        <button class="button" onclick="window.location.href='karnataka.html'"><img src="kar.png" alt="Karnataka">Karnataka</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharashtra Dishes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdf5e6;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .dish-container {
+            display: inline-block;
+            width: 250px; /* Ensuring uniform size */
+            height: 300px; /* Ensuring uniform size */
+            background-color: #ff9900;
+            color: white;
+            border-radius: 10px;
+            margin: 15px;
+            padding: 10px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            cursor: pointer;
+            vertical-align: top;
+        }
+        .dish-container:hover {
+            background-color: #cc7a00;
+            transform: scale(1.05);
+        }
+        .dish-container img {
+            width: 100%;
+            height: 70%; /* Keeping aspect ratio consistent */
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            transition: transform 0.3s ease;
+        }
+        .dish-container:hover img {
+            transform: scale(1.1);
+        }
+        .dish-name {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .back-button {
+            display: inline-block;
+            background-color: #ff9900;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .back-button:hover {
+            background-color: #cc7a00;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head><body>
+    <h1>Select a Dish</h1>
+    <div class="dish-container" onclick="window.location.href='Khar.html'">
+        <img src="https://redriverbluehills.wordpress.com/wp-content/uploads/2018/01/khar.jpg?w=640" alt="Khar">
+        <div class="dish-name">Khar</div>
+    </div>
+    <div class="dish-container" onclick="window.location.href='Pitha.html'">
+        <img src="https://www.archanaskitchen.com/images/archanaskitchen/0-Archanas-Kitchen-Recipes/2017/28-march/Sweet_Rice_Dumplings_Recipe_Mohura_Pitha-1_400.jpg" alt="Pitha">
+        <div class="dish-name">Pitha</div>
+    </div>
+    <div>
+        <button class="back-button" onclick="window.history.back()">Back</button>
+    </div>
+</body>
+</html>

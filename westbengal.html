@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharashtra Dishes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdf5e6;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .dish-container {
+            display: inline-block;
+            width: 250px; /* Ensuring uniform size */
+            height: 300px; /* Ensuring uniform size */
+            background-color: #ff9900;
+            color: white;
+            border-radius: 10px;
+            margin: 15px;
+            padding: 10px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            cursor: pointer;
+            vertical-align: top;
+        }
+        .dish-container:hover {
+            background-color: #cc7a00;
+            transform: scale(1.05);
+        }
+        .dish-container img {
+            width: 100%;
+            height: 70%; /* Keeping aspect ratio consistent */
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            transition: transform 0.3s ease;
+        }
+        .dish-container:hover img {
+            transform: scale(1.1);
+        }
+        .dish-name {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .back-button {
+            display: inline-block;
+            background-color: #ff9900;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .back-button:hover {
+            background-color: #cc7a00;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head><body>
+    <h1>Select a Dish</h1>
+    <div class="dish-container" onclick="window.location.href='AlooPosto.html'">
+        <img src="https://img-global.cpcdn.com/recipes/6a1707569a42adff/1200x630cq70/photo.jpg" alt="Aloo Posto">
+        <div class="dish-name">Aloo Posto</div>
+    </div>
+    <div class="dish-container" onclick="window.location.href='MishtiDoi.html'">
+        <img src="https://i0.wp.com/savorytales.com/wp-content/uploads/2017/11/IMG_6473.jpg?resize=707%2C471&ssl=1" alt="Mishti Doi ">
+        <div class="dish-name">Mishti Doi </div>
+    </div>
+    <div>
+        <button class="back-button" onclick="window.history.back()">Back</button>
+    </div>
+</body>
+</html>

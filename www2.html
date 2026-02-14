@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background: url('https://img.freepik.com/premium-photo/variety-food-including-bowl-different-sauces-other-food-items_889227-1545.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .form-box {
+            background: rgba(39, 39, 39, 0.8);
+            padding: 30px;
+            border-radius: 10px;
+            width: 400px;
+            color: white;
+            position: relative;
+        }
+        header {
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .input-box {
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .input-field {
+            font-size: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            height: 50px;
+            width: 100%;
+            padding: 0 10px 0 45px;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            transition: .2s ease;
+        }
+        .input-field:hover, .input-field:focus {
+            background: rgba(255, 255, 255, 0.25);
+        }
+        ::-webkit-input-placeholder {
+            color: #fff;
+        }
+        .input-box i {
+            position: absolute;
+            top: 50%;
+            left: 15px;
+            transform: translateY(-50%);
+            color: #fff;
+        }
+        .submit, .back {
+            font-size: 15px;
+            font-weight: 500;
+            color: black;
+            height: 45px;
+            width: 100%;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            background: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            transition: .3s ease-in-out;
+            margin-top: 10px;
+        }
+        .submit:hover, .back:hover {
+            background: rgba(255, 255, 255, 0.5);
+            box-shadow: 1px 5px 7px 1px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+    <title>Sign Up</title>
+</head>
+<body>
+    <div class="form-box">
+        <header>Sign Up</header>
+        <form onsubmit="handleRegister(event)">
+            <div class="input-box">
+                <i class="bx bx-user"></i>
+                <input type="text" class="input-field" placeholder="Firstname" required>
+            </div>
+            <div class="input-box">
+                <i class="bx bx-user"></i>
+                <input type="text" class="input-field" placeholder="Lastname" required>
+            </div>
+            <div class="input-box">
+                <i class="bx bx-envelope"></i>
+                <input type="text" class="input-field" placeholder="Email" required>
+            </div>
+            <div class="input-box">
+                <i class="bx bx-lock-alt"></i>
+                <input type="password" class="input-field" placeholder="Password" required>
+            </div>
+            <div class="input-box">
+                <input type="submit" class="submit" value="Register">
+            </div>
+        </form>
+        <button class="back" onclick="goBack()">Back</button>
+    </div>
+
+    <script>
+        function handleRegister(event) {
+            event.preventDefault();
+            const email = document.querySelector(".input-field[placeholder='Email']").value;
+            const password = document.querySelector(".input-field[placeholder='Password']").value;
+
+            if (!email.includes("@")) {
+                alert("This email is invalid.");
+            } else if (password.length < 6) {
+                alert("Password must be at least 6 characters.");
+            } else {
+                alert("Your account has been created.");
+            }
+        }
+
+        function goBack() {
+            window.history.back();
+        }
+    </script>
+</body>
+</html>

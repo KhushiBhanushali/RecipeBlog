@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Animation</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #4CAF50; /* Green background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            position: relative;
+        }
+
+        .logo-container {
+            position: absolute;
+            top: -200px; /* Start above the screen */
+            text-align: center;
+            animation: dropToCenter 2s ease-in-out, dropToBottom 2s ease-in-out 2s forwards;
+        }
+
+        .logo {
+            width: 700px;
+            height: auto;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: white;
+            margin-top: 20px;
+            opacity: 0; /* Initially hidden */
+            animation: fadeInText 1s ease-in-out 4s forwards; /* Fade in after animation completes */
+        }
+
+        @keyframes dropToCenter {
+            0% {
+                top: -200px; /* Start above the screen */
+            }
+            100% {
+                top: 40%; /* Pause at the center */
+            }
+        }
+
+        @keyframes dropToBottom {
+            0% {
+                top: 40%; /* Start at the center */
+            }
+            100% {
+                top: 85%; /* Drop near the bottom */
+            }
+        }
+
+        @keyframes fadeInText {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+    </style>
+    <script>
+        // Redirect to the main page after the animation completes
+        setTimeout(() => {
+            window.location.href = "project.html";
+        }, 4000);
+    </script>
+</head>
+<body>
+    <div class="logo-container">
+        <img src="Swad Se Swad Tak (1).png" alt="Swad Se Swad Tak Logo" class="logo">
+        <h1>Welcome to Swad Se Swad Tak</h1>
+    </div>
+</body>
+</html>
